@@ -14,9 +14,13 @@ I build reliable backend integrations and AI workflows, supported by independent
 - **Data-platform engineering** — validation, quarantine, deduplication, and read-only analytics, with a local-first GCP reference architecture.
 - **Web and platform hardening** — Linux, Docker, PHP/Apache, Nginx, proxy boundaries, backup verification, and rollback exercises.
 
-## Recent client work
+## Recent delivery & client work
 
-**SaaS technical audit — November 2026:** completed a scoped client engagement with a structured assessment and clear recommendations for next steps. Client feedback on Upwork highlighted the usefulness of the audit and the clarity of the guidance; client identity and private project details remain confidential.
+- **SaaS technical audit — November 2026:** completed a scoped client engagement with a structured assessment and clear recommendations for next steps. Client feedback on Upwork highlighted the usefulness of the audit and the clarity of the guidance; client identity and private project details remain confidential.
+- **LaFisio — Clinical management application (EMR/EHR)** · *Started Nov 2025; pilot implementation (2026).* React/Vite, Node.js/Express, Prisma and PostgreSQL work across patient records, appointments, treatment sessions, role-scoped access, persistence troubleshooting and pilot UAT. Controlled pilot, not a certified or at-scale EHR deployment.
+- **NMS Family Center — WordPress website delivery** · *May–Oct 2026, main development phase.* Responsive program content, contact/Donorbox/Tockify integrations, domain/SSL launch and client-managed content access. [Visit website](https://nmsfamilycenter.org/).
+
+Delivered through my independent SolidScripts practice; these projects overlap in time and are not separate full-time roles. Details: [Experience & CV](https://solidscripts.io/en/experience-cv/#recent-delivery).
 
 [Experience & CV](https://solidscripts.io/en/experience-cv/) · [Upwork profile](https://www.upwork.com/freelancers/cameraphp)
 
