@@ -24,6 +24,20 @@ Delivered through my independent SolidScripts practice; these projects overlap i
 
 [Experience & CV](https://solidscripts.io/en/experience-cv/) · [Upwork profile](https://www.upwork.com/freelancers/cameraphp)
 
+## Professional recommendations
+
+Feedback from former supervisors on my OneHourSiteFix / SharkGate work:
+
+> “He is someone you can genuinely count on, both as a technical professional and as a team leader.”
+>
+> — **Tomi Kervinen**, former supervisor · LinkedIn, December 2026
+
+> “He has a real gift for troubleshooting: calm, methodical, and persistent until he finds the actual cause rather than just the symptom.”
+>
+> — **Jonathan Morrissey**, former supervisor · LinkedIn, October 2026
+
+[Full recommendations and experience](https://solidscripts.io/en/experience-cv/#professional-recommendations) · [LinkedIn profile](https://www.linkedin.com/in/juan-pablo-gonzalez-camera-495ba523/)
+
 ## Selected work
 
 | Project | What it demonstrates |
