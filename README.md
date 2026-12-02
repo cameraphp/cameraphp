@@ -68,7 +68,7 @@ Feedback from former supervisors on my OneHourSiteFix / SharkGate work:
 
 ## Earlier marketplace experience
 
-**Storebook.net** — Approximately two years contributing PHP backend and business logic to a direct buyer–seller marketplace, including reusable classes, database normalization, and PayPal/Dwolla integrations. [Experience details](https://solidscripts.io/en/experience-cv/#storebook-marketplace).
+**Storebook.net** · *Contract period: April 2016 – September 2023.* Contributed PHP backend and business logic to a direct buyer–seller marketplace, including reusable classes, database normalization, and PayPal/Dwolla integrations. [Experience details](https://solidscripts.io/en/experience-cv/#storebook-marketplace).
 
 ## Engineering principles
 
