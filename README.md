@@ -66,9 +66,16 @@ Feedback from former supervisors on my OneHourSiteFix / SharkGate work:
 
 [Microsoft Agent Governance Toolkit — merged contribution](https://github.com/microsoft/agent-governance-toolkit/pull/3754): HIPAA-oriented healthcare identifier patterns, validation safeguards, and regression tests for regulated-workflow controls.
 
-## Earlier marketplace experience
+## Earlier web application experience
 
 **Storebook.net** · *Contract period: April 2016 – September 2023.* Contributed PHP backend and business logic to a direct buyer–seller marketplace, including reusable classes, database normalization, and PayPal/Dwolla integrations. [Experience details](https://solidscripts.io/en/experience-cv/#storebook-marketplace).
+
+- **IPEFH** · *2014–2015* — School-management application (Toluca, Mexico) covering student registration, item-sales/payments, reporting and role-based access.
+- **DJones/WardRobe** · *Develocity, 2014* — CakePHP 2 admin improvements, reports/statistics and jQuery Mobile/Bootstrap garment-ordering interfaces.
+- **Neurs** · *New Generation LLC, 2012* — Advertising and entrepreneur communication features, streaming integration and Linux/Tomcat configuration.
+- **Charitydine** · *Sovidigital, 2011–2012* — Reporting and Highcharts, Facebook integration and tracking, and order-payment integrations (PayPal and an additional gateway).
+
+[Earlier web application details](https://solidscripts.io/en/experience-cv/#earlier-web-development).
 
 ## Engineering principles
 
