@@ -66,6 +66,10 @@ Feedback from former supervisors on my OneHourSiteFix / SharkGate work:
 
 [Microsoft Agent Governance Toolkit — merged contribution](https://github.com/microsoft/agent-governance-toolkit/pull/3754): HIPAA-oriented healthcare identifier patterns, validation safeguards, and regression tests for regulated-workflow controls.
 
+## Earlier marketplace experience
+
+**Storebook.net** — Approximately two years contributing PHP backend and business logic to a direct buyer–seller marketplace, including reusable classes, database normalization, and PayPal/Dwolla integrations. [Experience details](https://solidscripts.io/en/experience-cv/#storebook-marketplace).
+
 ## Engineering principles
 
 - Validate inputs and outputs, and keep tool boundaries explicit.
