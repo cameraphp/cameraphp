@@ -22,7 +22,7 @@ I build reliable backend integrations and AI workflows, supported by independent
 
 Delivered through my independent SolidScripts practice; these projects overlap in time and are not separate full-time roles. Details: [Experience & CV](https://solidscripts.io/en/experience-cv/#recent-delivery).
 
-[Experience & CV](https://solidscripts.io/en/experience-cv/) · [Upwork profile](https://www.upwork.com/freelancers/cameraphp)
+[Experience & CV](https://solidscripts.io/en/experience-cv/) · [Upwork: 100% Job Success · Top Rated Plus](https://www.upwork.com/freelancers/cameraphp) — December 2026
 
 ## Professional recommendations
 
